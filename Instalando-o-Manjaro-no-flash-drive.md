@@ -1,5 +1,3 @@
-## Instalando o Manjaro no flash drive
-
 1. Obtenha os materiais:
     - Flash drive de pelo menos 8GB onde ficará a imagem de instalação (FD1)
     - Flash drive de pelo menos 8GB onde será instalado o Manjaro (FD2)
