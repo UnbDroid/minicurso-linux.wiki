@@ -18,6 +18,6 @@
 
 4. Instale o Manjaro no FD2
     - Conecte o sistema à internet através da interface gráfica (opcional)
-    - Selecione a opção Launch Installer na janela que aparecer e siga as instruções.
+    - Selecione a opção Launch Installer na janela que aparecer e siga as instruções. Na seção Partitions, selecione o FD2 e a opção Erase Disk. Escolha a opção No Swap e o FD2 como local de instalação do Master Boot Record.
     - Muito cuidado ao selecionar o drive onde será instalado o Manjaro. Certifique-se de que foi selecionado o FD2.
     - Ao final da operação, reinicie a máquina dando boot através do FD2.
