@@ -14,6 +14,7 @@
 - `cp <origem> <destino>`: copia o arquivo de origem para o endereço de destino.
 - `mv <origem> <destino>`: move (recorta) o arquivo da origem para o destino.
 - `cat <arquivo>`: escreve no terminal o conteúdo do arquivo.
+- `rm`: deleta permanentemente o arquivo.
 
 ## Rede
 
